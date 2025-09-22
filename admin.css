@@ -1,0 +1,181 @@
+
+
+
+
+
+
+
+.admin-review-section {
+    background-color: #f1f1f1;
+    padding: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+  }
+  .reviews, .notifications, .messages{
+    flex-basis: 33%;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    border: 2px solid lightslategray;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: lightgray;
+    color: lightslategray;
+  }
+  .admin-review-section h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .reviews {
+  
+    margin-right: 20px;
+   
+  }
+  
+  .review {
+    display: flex;
+   flex-direction: column;
+    margin-bottom: 10px;
+   
+  }
+  
+  .review-content {
+    flex: 1;
+  }
+  
+  .review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+  }
+  
+  .review-header img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .review-header h3 {
+    margin: 0;
+  }
+  
+  .review-text {
+    margin: 0;
+  }
+  
+  .review-actions {
+    display: flex;
+    margin-top: 10px;
+  }
+  
+  .approve-btn,
+  .reject-btn {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  .approve-btn {
+    background-color: #4caf50;
+  }
+  
+  .reject-btn {
+    background-color: #f44336;
+  }
+  
+  .notifications {
+    flex-basis: 30%;
+    margin-bottom: 20px;
+    
+  
+    
+  }
+  
+  .notification-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .notification-item {
+    margin-bottom: 10px;
+    background-color: #e6e6e6;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .notification-text {
+    margin: 0;
+  }
+  
+  .messages {
+    flex-basis: 30%;
+  }
+  
+  .message {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid lightslategray;
+    
+    border-radius: 20px;
+    background-color: #e6e6e6;
+   
+  }
+  .message:last-child{
+    margin-bottom: 0;
+    border-bottom: none;
+  }
+
+  
+  .message-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+  }
+  
+  .message-header img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .message-header h3 {
+    margin: 0;
+  }
+  
+  .message-text {
+    margin: 0;
+    
+  }
+
+
+  
+
+
+       
+         
+           
+      
+                  
+               
+          
+
+        
+          
+          
+           
+   
+ 
+ 
+   
+   
+
+       
